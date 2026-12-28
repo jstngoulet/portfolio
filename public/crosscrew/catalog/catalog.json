@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "revision": 2,
+  "packs": [
+    {
+      "id": "pets",
+      "title": "At the Park",
+      "subtitle": "A quick word square",
+      "enabled": true,
+      "premium": false,
+      "items": [
+        {
+          "enabled": true,
+          "title": "Play Ball",
+          "level": "Mini",
+          "id": "e7d63e95475723829bae4f802862a57ed6233eec68941ea9349e6f5da8b2c1d5"
+        }
+      ]
+    },
+    {
+      "id": "colors",
+      "title": "Under the Canopy",
+      "subtitle": "A woodland word square",
+      "enabled": true,
+      "premium": true,
+      "items": [
+        {
+          "enabled": true,
+          "title": "Forest Stage",
+          "level": "Mini",
+          "id": "7dfecab21ad0b3ac9386e3634327264b895ff82cc4bbd41a5d556ebcc99a05b2"
+        }
+      ]
+    }
+  ]
+}

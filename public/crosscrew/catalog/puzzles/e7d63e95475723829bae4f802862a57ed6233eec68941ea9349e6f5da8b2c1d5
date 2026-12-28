@@ -1,0 +1,102 @@
+{
+  "version": "http://ipuz.org/v2",
+  "kind": [
+    "http://ipuz.org/crossword#1"
+  ],
+  "title": "Play Ball",
+  "author": "CrossCrew",
+  "dimensions": {
+    "width": 4,
+    "height": 4
+  },
+  "puzzle": [
+    [
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      0,
+      0,
+      0
+    ],
+    [
+      7,
+      0,
+      0,
+      0
+    ]
+  ],
+  "solution": [
+    [
+      "B",
+      "A",
+      "L",
+      "L"
+    ],
+    [
+      "A",
+      "R",
+      "E",
+      "A"
+    ],
+    [
+      "L",
+      "E",
+      "A",
+      "D"
+    ],
+    [
+      "L",
+      "A",
+      "D",
+      "Y"
+    ]
+  ],
+  "clues": {
+    "Across": [
+      [
+        1,
+        "What a retriever brings back"
+      ],
+      [
+        5,
+        "Length times width"
+      ],
+      [
+        6,
+        "Take the front position"
+      ],
+      [
+        7,
+        "Tramp’s Disney dinner date"
+      ]
+    ],
+    "Down": [
+      [
+        1,
+        "Something to catch or throw"
+      ],
+      [
+        2,
+        "Part of town"
+      ],
+      [
+        3,
+        "Leash, in London"
+      ],
+      [
+        4,
+        "First word in a beetle’s name"
+      ]
+    ]
+  }
+}

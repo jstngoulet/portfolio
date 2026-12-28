@@ -4,3 +4,13 @@ publish = "dist"
 
 [build.environment]
 NODE_VERSION = "22"
+
+[[headers]]
+for = "/crosscrew/catalog/catalog.json"
+[headers.values]
+Cache-Control = "no-cache, must-revalidate"
+
+[[headers]]
+for = "/crosscrew/catalog/puzzles/*"
+[headers.values]
+Cache-Control = "public, max-age=86400, immutable"
