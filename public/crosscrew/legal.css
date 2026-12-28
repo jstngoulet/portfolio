@@ -85,12 +85,8 @@ main {
   text-transform: uppercase;
   color: var(--accent);
 }
-.product::before {
-  content: '';
-  width: 1.65rem;
-  aspect-ratio: 1;
-  background: conic-gradient(currentColor 25%, transparent 0 50%, currentColor 0 75%, transparent 0)
-    0 0 / 66.667% 66.667%;
+.product img {
+  border-radius: 22%;
 }
 h1,
 h2 {
