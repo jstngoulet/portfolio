@@ -34,6 +34,11 @@ export default function Footer(): JSX.Element {
           <SocialMediaLinks id='social-links' />
         </div>
       </div>
+      <nav aria-label="CrossCrew" className="flex flex-wrap gap-x-5 gap-y-2 border-t border-slate-300 pt-4 text-sm dark:border-slate-700">
+        <strong>CrossCrew</strong>
+        <a className="underline underline-offset-4" href="/crosscrew/privacy/">Privacy Policy</a>
+        <a className="underline underline-offset-4" href="/crosscrew/terms/">Terms and Conditions</a>
+      </nav>
     </footer>
   )
 }
