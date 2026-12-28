@@ -1,0 +1,91 @@
+{
+  "iOS Development": [
+    "Swift",
+    "SwiftUI",
+    "Xcode",
+    "xcodes",
+    "Objective-C",
+    "Cocoapods",
+    "Swift Package Manager",
+    "RxSwift / RxCocoa",
+    "Markdown",
+    "Fastlane",
+    "Jazzy"
+  ],
+  "Integrations": [
+    "DataDog",
+    "Heap",
+    "Auth0",
+    "Segment",
+    "Gluu",
+    "FullStory",
+    "Google Firebase",
+    "Iterable",
+    "Salesforce",
+    "Salesforce Marketing Cloud",
+    "Zendesk",
+    "Close.io",
+    "Sendbird",
+    "TrustKit",
+    "Facebook",
+    "Snowplow",
+    "Apollo GraphQL",
+    "Mitek MiSnap",
+    "Arity",
+    "Argyle",
+    "Plaid",
+    "Realm (Now Atlas)",
+    "Algolia",
+    "Adjust MMP"
+  ],
+  "Software": [
+    "Atlassian Jira",
+    "Atlassian Confluence",
+    "Datadog",
+    "Miro",
+    "Notion",
+    "GitHub",
+    "GitLab",
+    "VSCode",
+    "Asana",
+    "Slack",
+    "Google Workspace",
+    "ChatGPT"
+  ],
+  "Data / Product Analytics": [
+    "Dremio",
+    "Databricks",
+    "Apache Superset",
+    "Metabase",
+    "Heap Analytics",
+    "FullStory Analytics",
+    "Tableau",
+    "Google Analytics",
+    "Snowplow",
+    "Segment",
+    "Amazon Redshift",
+    "Adjust MMP"
+  ],
+  "Ideologies / Architectures": [
+    "MVVM",
+    "MVC",
+    "VIPER",
+    "Domain Driven Design",
+    "Event Driven Design",
+    "12 Factor Applications",
+    "Least Privilege Access",
+    "OpenID Connect",
+    "Representational State Transfer (REST)",
+    "Command Query Responsibility Segregation (CQRS)",
+    "Agile SCRUM",
+    "Agile KANBAN",
+    "EDGE"
+  ],
+  "Education": [
+    "BS in Computer Science from CSUSM",
+    "AA in Liberal Arts from MiraCosta College"
+  ],
+  "Certificates": [
+    "Domain Driven Design"
+  ]
+}

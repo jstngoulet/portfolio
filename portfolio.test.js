@@ -1,0 +1,76 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync, statSync } from 'node:fs'
+import products from './netlify/functions/products.mjs'
+import projects from './content/projects.json' with { type: 'json' }
+const html = (path) => readFileSync('dist/' + path + 'index.html', 'utf8')
+test('content and local destinations survive the build', () => {
+  assert.ok(projects.length >= 18)
+  assert.equal(new Set(projects.map((p) => p.id)).size, projects.length)
+  for (const p of projects) assert.ok(html('projects/').includes('id="' + p.id + '"'))
+  assert.equal(html('recommendations/').match(/<blockquote>/g).length >= 10, true)
+  assert.match(html('crosscrew/support/'), /data-netlify="true"/)
+  for (const path of [
+    '',
+    'about/',
+    'recommendations/',
+    'projects/',
+    'crosscrew/privacy/',
+    'crosscrew/terms/',
+    'crosscrew/support/',
+    'crosscrew/support/thanks/',
+  ]) {
+    const page = html(path)
+    assert.doesNotMatch(page, /licdn.com|localhost|refr_source/)
+    for (const [, link] of page.matchAll(/(?:href|src|action)="(\/[^"#]*)/g)) {
+      const file = 'dist' + link.split('?')[0]
+      assert.ok(statSync(file.endsWith('/') ? file + 'index.html' : file).isFile(), link)
+    }
+  }
+})
+test('publisher discovery deduplicates, excludes other publishers and keeps only public opted-in repos', async (t) => {
+  const app = {
+    bundleId: 'com.personal.crosswordcompanion',
+    artistId: 123,
+    trackId: 1,
+    trackName: 'CrossCrew',
+  }
+  const repo = { owner: { login: 'jstngoulet' }, name: 'Example', topics: ['portfolio-product'] }
+  t.mock.method(globalThis, 'fetch', async (url) => {
+    if (url.includes('api.github'))
+      return Response.json({ items: [repo, { ...repo, private: true }, { ...repo, topics: [] }] })
+    if (url.includes('entity=software'))
+      return Response.json({
+        results: [
+          app,
+          { ...app, bundleId: 'new', trackName: 'Next', trackId: 2 },
+          { ...app, bundleId: 'other', artistId: 345 },
+        ],
+      })
+    return Response.json({ results: [app] })
+  })
+  assert.deepEqual(
+    (await (await products()).json()).map((p) => p.title),
+    ['CrossCrew', 'Next', 'Example']
+  )
+})
+test('unavailable providers leave the static catalog intact', async (t) => {
+  t.mock.method(globalThis, 'fetch', async () => {
+    throw Error('offline')
+  })
+  assert.deepEqual(await (await products()).json(), [])
+})
+
+test('portfolio and error pages use the JG icon set', () => {
+  for (const file of ['index.html', '404.html', 'about/index.html', 'recommendations/index.html', 'projects/index.html']) {
+    const page = readFileSync('dist/' + file, 'utf8')
+    for (const icon of ['mark.svg', 'favicon.ico', 'apple-touch-icon.png', 'manifest.json']) {
+      assert.ok(page.includes('href="/' + icon + '?v=jg"'))
+    }
+  }
+  const manifest = JSON.parse(readFileSync('dist/manifest.json', 'utf8'))
+  for (const icon of manifest.icons) {
+    const png = readFileSync('dist' + icon.src.split('?')[0])
+    assert.equal(icon.sizes, png.readUInt32BE(16) + 'x' + png.readUInt32BE(20))
+  }
+})

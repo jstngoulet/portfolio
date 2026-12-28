@@ -1,0 +1,310 @@
+[
+  {
+    "id": "crosscrew",
+    "bundle": "com.personal.crosswordcompanion",
+    "title": "CrossCrew",
+    "category": "Word games",
+    "featured": true,
+    "icon": "/crosscrew/icon.png",
+    "tags": [
+      "Swift",
+      "iOS",
+      "Bluetooth",
+      "AirPlay"
+    ],
+    "description": "A daily crossword you can solve together. I built CrossCrew so one person can host a puzzle on an iPhone and friends can join nearby or in a browser without an account. Colored cursors show who’s working on each clue. You can also speak an answer or have the next clue read aloud.",
+    "links": {
+      "Support": "/crosscrew/support/",
+      "Privacy": "/crosscrew/privacy/",
+      "Terms": "/crosscrew/terms/"
+    }
+  },
+  {
+    "id": "beerhopper",
+    "bundle": "com.beerhopper.ios.BeerHopper",
+    "title": "BeerHopper",
+    "category": "Brewing tools",
+    "featured": true,
+    "icon": "/beerhopper.png?v=23de4ea",
+    "tags": [
+      "SwiftUI",
+      "Swift",
+      "Universal Links",
+      "REST"
+    ],
+    "description": "My first Beer Hopper helped people find a pint. Now I’m building tools for the people brewing it. The SwiftUI app lets brewers run calculations without signing in, share a result and reopen it on iPhone or the web through the same link.",
+    "links": {
+      "Website": "https://www.beerhopper.com/"
+    }
+  },
+  {
+    "id": "hyrecar",
+    "title": "HyreCar by Getaround",
+    "category": "Marketplace",
+    "featured": true,
+    "tags": [
+      "Swift",
+      "Fastlane CI",
+      "Snowplow",
+      "SwiftUI",
+      "Sendbird",
+      "Firebase",
+      "MiSnap OCR",
+      "OpenID",
+      "Stripe",
+      "Algolia",
+      "Argyle",
+      "Iterable",
+      "Adjust MMP",
+      "Zendesk",
+      "Salesforce",
+      "AppAuth",
+      "Apollo GraphQL",
+      "REST",
+      "GLUU",
+      "TrustKit",
+      "Heap Analytics",
+      "Salesforce Integrations",
+      "Datadog",
+      "Instabug",
+      "CocoaPods",
+      "Swift Package Manager"
+    ],
+    "links": {
+      "Former App Store listing": "https://apps.apple.com/us/app/hyrecar-driver-gig-rentals/id1440817663",
+      "Former Google Play listing": "https://play.google.com/store/apps/details?id=com.yellowishdev.hyrecarandroid"
+    },
+    "description": "I built HyreCar’s iOS app from scratch in 2018 and managed it through 2024. The marketplace helped gig workers rent cars from other people, including drivers with limited credit. We shipped on schedule with extra features. I added phone verification, document scanning and rental management, and led product analytics across iOS, Android and web."
+  },
+  {
+    "id": "beer-hopper-2",
+    "title": "Beer Hopper · Swift edition",
+    "category": "Food & Drink",
+    "featured": true,
+    "tags": [
+      "Swift",
+      "Realm",
+      "CocoaPods"
+    ],
+    "links": {},
+    "description": "I rebuilt my original Objective-C brewery guide in Swift with a new icon, a consistent color palette and a social feed. People could follow friends to see which breweries they visited and which beers they liked."
+  },
+  {
+    "id": "other-mind",
+    "title": "Other Mind",
+    "category": "Social Network",
+    "featured": false,
+    "tags": [
+      "Watson AI",
+      "Uber API",
+      "Stripe",
+      "Plaid",
+      "Socket.io",
+      "REST"
+    ],
+    "links": {
+      "Former App Store listing": "https://apps.apple.com/us/app/8/id1321747249"
+    },
+    "description": "Other Mind brought direct messages, event groups and public channels together in a subscription app. People could share anything from voice clips and photos to Word documents and Sketch files in the same conversation."
+  },
+  {
+    "id": "crowdsourz",
+    "title": "CrowdSorz",
+    "category": "Social Network",
+    "featured": false,
+    "tags": [
+      "Swift",
+      "REST",
+      "Facebook API",
+      "Twitter API"
+    ],
+    "links": {
+      "Former App Store listing": "https://apps.apple.com/us/app/crowdsorz/id1149315899"
+    },
+    "description": "CrowdSorz let people recommend products and services without ads. Readers could pass a recommendation along or pin it to a board for later."
+  },
+  {
+    "id": "bankroll",
+    "title": "BankRoll (now Guac)",
+    "category": "Finance",
+    "featured": true,
+    "tags": [
+      "Swift",
+      "REST",
+      "Plaid",
+      "Finance"
+    ],
+    "links": {
+      "Website": "https://guacapp.com/",
+      "App Store": "https://apps.apple.com/us/app/guac-save-while-you-spend/id1463903144",
+      "Google Play": "https://play.google.com/store/apps/details?id=com.guac"
+    },
+    "description": "BankRoll, now Guac, helped people save with each purchase. It connected to a bank account through Bank of the Internet and moved money into savings according to each person’s rules, from rounding up to setting aside a percentage."
+  },
+  {
+    "id": "tending",
+    "title": "Tending",
+    "category": "Social Network",
+    "featured": false,
+    "tags": [
+      "Swift",
+      "Realm",
+      "REST",
+      "Yelp API"
+    ],
+    "links": {
+      "Former App Store listing": "https://apps.apple.com/us/app/tending/id1188208027"
+    },
+    "description": "Tending connected bartenders with their regulars. Bartenders could post specials, share photos and let customers know when they’d be behind the bar again."
+  },
+  {
+    "id": "yurparty",
+    "title": "YurParty",
+    "category": "Productivity",
+    "featured": false,
+    "tags": [
+      "Swift",
+      "Swift Server",
+      "REST",
+      "Core Data",
+      "AWS - S3"
+    ],
+    "links": {
+      "Former App Store listing": "https://apps.apple.com/us/app/yurparty/id1301502988"
+    },
+    "description": "YurParty helped people plan parties by comparing ratings and contacting vendors directly. A parent organizing a birthday could find a venue, arrange rentals and book services in one place."
+  },
+  {
+    "id": "referaway",
+    "title": "Referaway",
+    "category": "Social Network",
+    "featured": false,
+    "tags": [
+      "Swift",
+      "Core Data",
+      "REST"
+    ],
+    "links": {
+      "Former App Store listing": "https://apps.apple.com/us/app/referaway/id1095691498"
+    },
+    "description": "Referaway let people send, receive and track referrals for professionals, vendors and customers. Members could join or create groups to build a shared network of people they trusted."
+  },
+  {
+    "id": "beer-hopper-obj-c",
+    "title": "Beer Hopper · Original",
+    "category": "Social Network",
+    "featured": false,
+    "tags": [
+      "Objective-C",
+      "Airtable",
+      "REST"
+    ],
+    "links": {
+      "Former App Store listing": "https://apps.apple.com/us/app/beer-hopper/id1073181416"
+    },
+    "description": "I built the original Beer Hopper to find San Diego microbreweries by distance. It showed each brewery’s hours, full beer list, current taps and ratings for both the beer and the brewery."
+  },
+  {
+    "id": "crony",
+    "title": "Crony",
+    "category": "Social Network",
+    "featured": false,
+    "tags": [
+      "Objective-C",
+      "Yelp API",
+      "Sendbird"
+    ],
+    "links": {
+      "Former App Store listing": "https://apps.apple.com/us/app/crony/id999180611"
+    },
+    "description": "On a team of three, I built the interface and on-device logic for Crony. Anonymous location counts showed how busy nearby businesses were without keeping individual histories. We retired the app when interest stayed low."
+  },
+  {
+    "id": "krash-kourse",
+    "title": "Krash Kourse",
+    "category": "Games",
+    "featured": true,
+    "tags": [
+      "Objective-C",
+      "Game Center"
+    ],
+    "links": {
+      "Former App Store listing": "https://apps.apple.com/us/app/krash-kourse-2/id968211755"
+    },
+    "description": "My most downloaded game was an endless driving game. Players dodged traffic and earned points for distance and pickups. I modeled one car in SketchUp and repainted it to create the rest of the traffic."
+  },
+  {
+    "id": "word-games",
+    "title": "Word Games",
+    "category": "Games",
+    "featured": false,
+    "tags": [
+      "Objective-C",
+      "Game Center"
+    ],
+    "links": {
+      "Former App Store listing": "https://apps.apple.com/us/app/word-games/id898017804"
+    },
+    "description": "Players unscrambled letters by dragging them into squares. Easy rounds supplied every letter for three-letter words. Medium started at four letters with partial hints, and hard started at five with no hints."
+  },
+  {
+    "id": "that-game",
+    "title": "That Game",
+    "category": "Games",
+    "featured": false,
+    "tags": [
+      "Objective-C",
+      "Game Center",
+      "REST"
+    ],
+    "links": {
+      "Former App Store listing": "https://apps.apple.com/us/app/that-game/id959433718"
+    },
+    "description": "I learned touch and drag handling by building a game about catching falling eggs. Players slid knots along trees to move nests, avoided bombs and could buy extra lives, change the speed or add a safety basket."
+  },
+  {
+    "id": "portfolio",
+    "title": "Project Portfolio",
+    "category": "Productivity",
+    "featured": true,
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "links": {},
+    "description": "I taught myself the fundamentals of web development by building my first portfolio with plain HTML, CSS and JavaScript. I hosted it on DigitalOcean and paired each project story with images of the app."
+  },
+  {
+    "id": "beer-hopper-web-legacy",
+    "title": "Beer Hopper (Web)",
+    "category": "Social Network",
+    "featured": false,
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "MySQL",
+      "PHP"
+    ],
+    "links": {
+      "GitHub": "https://github.com/CSUSM-Web-Dev-F2016/f2016-Sem_Project"
+    },
+    "description": "Five of us turned my brewery guide into a social website for a class at CSUSM. We drew wireframes, mapped the database relationships and built a PHP and MySQL backend for user contributions. We used GitHub to coordinate the work."
+  },
+  {
+    "id": "nand-2-tetris",
+    "title": "Nand2Tetris",
+    "category": "Education",
+    "featured": true,
+    "tags": [
+      "VHDL",
+      "Java",
+      "Assembly"
+    ],
+    "links": {
+      "Course": "https://www.nand2tetris.org/"
+    },
+    "description": "Starting with a NAND gate, I worked through logic gates, an arithmetic unit, a virtual machine and an operating system. We spent a week on most stages and two on the larger ones. I used Java to build tools for the Jack language, then ran a Jack program on the computer we’d built."
+  }
+]
