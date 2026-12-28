@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1"
+    />
+    <link
+      rel="icon"
+      href="/favicon.ico"
+    />
+    <link
+      rel="stylesheet"
+      href="/crosscrew/legal.css"
+    />
+    <title>CrossCrew Support | Justin Goulet</title>
+    <meta
+      name="description"
+      content="Get help with CrossCrew multiplayer, AirPlay and subscriptions or send a private support request."
+    />
+    <link
+      rel="canonical"
+      href="https://tizzle.dev/crosscrew/support/"
+    />
+  </head>
+  <body id="top">
+    <header>
+      <a
+        class="brand"
+        href="/"
+        >Justin <strong>(Tizzle)</strong> Goulet</a
+      >
+      <nav aria-label="CrossCrew">
+        <a href="/crosscrew/privacy/">Privacy</a><a href="/crosscrew/terms/">Terms</a
+        ><a
+          href="/crosscrew/support/"
+          aria-current="page"
+          >Support</a
+        >
+      </nav>
+    </header>
+    <main>
+      <div class="product">CrossCrew</div>
+      <h1>Support</h1>
+      <p class="lead">
+        Find answers below or <a href="#contact">send a private message</a> about CrossCrew.
+      </p>
+      <details>
+        <summary>How do I join a friend’s puzzle?</summary>
+        <p>
+          On the host phone, open a puzzle, tap the people icon and choose Share via Wi-Fi. Connect
+          both phones to the same trusted Wi-Fi network or hotspot and scan the QR code with the
+          other phone. Keep the host app open. If approval is on, the host needs to accept your
+          request.
+        </p>
+        <p>
+          For nearby play, enable Bluetooth and choose the host’s session. If your browser can’t
+          find the host, use Wi-Fi instead. Stop sharing after the game.
+        </p>
+      </details>
+      <details>
+        <summary>How do I restore Plus or cancel a trial?</summary>
+        <p>
+          Open the library menu, choose Manage Subscription and tap Restore Purchases using the
+          Apple Account that subscribed. To cancel a trial or change plans,
+          <a href="https://apps.apple.com/account/subscriptions">open Apple subscriptions</a>.
+          Cancel at least 24 hours before your trial ends to avoid renewal. Saved puzzles remain
+          playable after Plus ends.
+        </p>
+      </details>
+      <details>
+        <summary>How do I show a puzzle on my TV?</summary>
+        <p>
+          With Plus active, open Control Center, tap Screen Mirroring and select an AirPlay display.
+          Return to CrossCrew and open a puzzle. If the display is missing, check that both devices
+          are on the same network.
+        </p>
+      </details>
+      <h2 id="contact">Contact CrossCrew</h2>
+      <p>
+        Include your device model, app version and what happened. Leave out passwords, receipts,
+        session codes, payment details and private puzzle files.
+      </p>
+      <form
+        name="crosscrew-support"
+        method="POST"
+        action="/crosscrew/support/thanks/"
+        data-netlify="true"
+        netlify-honeypot="bot-field"
+      >
+        <input
+          type="hidden"
+          name="form-name"
+          value="crosscrew-support"
+        />
+        <input
+          type="hidden"
+          name="app"
+          value="CrossCrew"
+        />
+        <p hidden>
+          <label
+            >Leave empty
+            <input
+              name="bot-field"
+              tabindex="-1"
+              autocomplete="off"
+          /></label>
+        </p>
+        <label for="topic">Topic</label>
+        <select
+          id="topic"
+          name="topic"
+          required
+        >
+          <option value="">Choose a topic</option>
+          <option>Gameplay and puzzles</option>
+          <option>Multiplayer and displays</option>
+          <option>Subscription and trial</option>
+          <option>Privacy or data request</option>
+          <option>Bug report</option>
+          <option>Other</option>
+        </select>
+        <label for="email">Your email for a reply</label>
+        <input
+          id="email"
+          name="email"
+          type="email"
+          autocomplete="email"
+          maxlength="254"
+          required
+        />
+        <label for="message">Message</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="6"
+          maxlength="4000"
+          required
+        ></textarea>
+        <p class="date">
+          Netlify processes this request for CrossCrew support. Your message is private. See the
+          <a href="/crosscrew/privacy/">Privacy Policy</a>.
+        </p>
+        <button type="submit">Send message</button>
+      </form>
+      <p class="offline">The support form is temporarily unavailable. Please try again later.</p>
+    </main>
+    <footer>
+      <a href="/crosscrew/privacy/">Privacy Policy</a><a href="#top">Back to top ↑</a>
+    </footer>
+  </body>
+</html>

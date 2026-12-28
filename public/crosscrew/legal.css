@@ -131,3 +131,56 @@ footer {
     break-after: avoid;
   }
 }
+details {
+  border-bottom: 1px solid var(--rule);
+}
+summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 1rem 0;
+}
+label {
+  display: block;
+  font-weight: 700;
+  margin-top: 1.25rem;
+}
+input,
+textarea,
+select,
+button {
+  font: inherit;
+  color: inherit;
+  background: var(--paper);
+  padding: 0.65rem 0.8rem;
+  border-radius: 0.55rem;
+  border: 1px solid var(--muted);
+}
+input,
+textarea,
+select {
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: 0.35rem;
+}
+textarea {
+  resize: vertical;
+}
+button {
+  background: var(--accent);
+  color: var(--paper);
+  border: 0;
+  font-weight: 700;
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+/* Netlify removes data-netlify during form detection. Avoid sending messages to an inactive endpoint. */
+form[data-netlify],
+.offline {
+  display: none;
+}
+form[data-netlify] + .offline {
+  display: block;
+}
