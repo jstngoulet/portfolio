@@ -88,3 +88,15 @@ test('CrossCrew advertises the TV upgrade and includes the framed gameplay asset
   }
   assert.ok(statSync('dist/crosscrew/media/crosscrew-social.jpg').size > 0)
 })
+
+test('CrossCrew support and policy pages share the product navigation and theme', () => {
+  for (const slug of ['privacy', 'terms', 'support', 'support/thanks']) {
+    const page = html('crosscrew/' + slug + '/')
+    assert.match(page, /href="\/crosscrew\/game.css"/)
+    assert.match(page, /href="\/crosscrew\/legal.css"/)
+    assert.match(page, /href="\/crosscrew\/"/)
+    assert.match(page, /class="night mast"/)
+    assert.match(page, /href="\/crosscrew\/support\/"/)
+    assert.doesNotMatch(page, /mailto:/)
+  }
+})

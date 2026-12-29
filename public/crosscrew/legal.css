@@ -1,182 +1,93 @@
-:root {
-  color-scheme: light dark;
-  --ink: #1e293b;
-  --paper: #fff;
-  --accent: #b91c1c;
-  --muted: #475569;
-  --rule: #cbd5e1;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --ink: #f8fafc;
-    --paper: #090909;
-    --accent: #fca5a5;
-    --muted: #cbd5e1;
-    --rule: #334155;
-  }
-}
-body {
-  margin: auto;
-  max-width: 68rem;
-  padding-inline: clamp(1.2rem, 5vw, 4rem);
-  font: 1.075rem/1.65 'Nunito Sans', system-ui, sans-serif;
-  color: var(--ink);
-  background: var(--paper);
+/* The masthead, navigation, type and controls inherit the landing page theme. */
+.reading {
+  max-width: 46rem;
   overflow-wrap: anywhere;
 }
-a {
-  color: var(--accent);
-  text-underline-offset: 0.2em;
+.mast {
+  padding-block: clamp(2.4rem, 5.4vw, 5rem);
 }
-a:hover {
-  text-decoration-thickness: 0.15em;
+.mast .date {
+  color: #d6e6ff;
+  margin-top: 1rem;
 }
-a:focus-visible {
-  outline: 3px solid currentColor;
-  outline-offset: 4px;
+header [aria-current] {
+  color: var(--gold);
 }
-header,
-footer,
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.5rem 1.4rem;
+.prose {
+  padding-block: clamp(2rem, 4vw, 4rem) clamp(4rem, 7vw, 7rem);
 }
-header,
-footer {
-  justify-content: space-between;
-  padding-block: 1.3rem;
-  font-size: 1rem;
+.prose > :first-child {
+  margin-top: 0;
 }
-header {
-  border-bottom: 1px solid var(--rule);
-}
-header a {
-  padding-block: 0.45rem;
-}
-.brand {
-  font-weight: 300;
-  text-transform: uppercase;
-  font-size: 1.22rem;
-}
-.brand,
-nav a:not([aria-current]) {
+.prose .lead {
   color: inherit;
-  text-decoration: none;
+  max-width: none;
 }
-header a:hover {
-  text-decoration: underline;
+.prose a:not(.button), footer [aria-current] {
+  color: var(--blue);
 }
-[aria-current] {
-  font-weight: 700;
+.prose h2 {
+  margin: 2.6rem 0 1rem;
+  font-size: clamp(1.65rem, 3.5vw, 2.15rem);
+  scroll-margin-top: 1.4rem;
 }
-main {
-  margin: clamp(2rem, 6vw, 5rem) auto 4rem;
-  max-width: 43rem;
-}
-.product {
-  display: flex;
-  align-items: center;
-  gap: 0.7rem;
-  font-size: 0.9rem;
-  font-weight: 800;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--accent);
-}
-.product img {
-  border-radius: 22%;
-}
-h1,
-h2 {
-  line-height: 1.14;
-  text-wrap: balance;
-}
-h1 {
-  margin: 0.5rem 0 0.8rem;
-  font-size: clamp(2.2rem, 6vw, 4rem);
-  letter-spacing: -0.045em;
-}
-h2 {
-  margin: 2.3rem 0 0.7rem;
-  font-size: 1.45rem;
-  letter-spacing: -0.02em;
-}
-p {
-  margin: 0.55rem 0 1rem;
-}
-.date,
-footer {
-  color: var(--muted);
-  font-size: 0.95rem;
-}
-.lead {
-  font-size: 1.2rem;
-  margin-block: 1.7rem 2.3rem;
-}
-footer {
+.prose details + h2 {
   border-top: 1px solid var(--rule);
+  padding-top: 2.5rem;
+  margin-top: 0;
 }
-@media print {
-  header,
-  footer {
-    display: none;
-  }
-  h2 {
-    break-after: avoid;
-  }
+.prose summary + p, .prose details p {
+  margin-top: 0;
 }
-details {
-  border-bottom: 1px solid var(--rule);
+.date {
+  font-size: .98rem;
 }
-summary {
-  cursor: pointer;
-  font-weight: 700;
-  padding: 1rem 0;
+form {
+  margin-top: 1.6rem;
+  padding: clamp(1rem, 4vw, 2rem);
+  background: #efe7d7;
+  border-radius: 1.3rem;
 }
 label {
   display: block;
   font-weight: 700;
-  margin-top: 1.25rem;
 }
-input,
-textarea,
-select,
-button {
+input, textarea, select, button {
   font: inherit;
   color: inherit;
-  background: var(--paper);
-  padding: 0.65rem 0.8rem;
-  border-radius: 0.55rem;
-  border: 1px solid var(--muted);
 }
-input,
-textarea,
-select {
-  box-sizing: border-box;
+input, textarea, select {
+  display: block;
   width: 100%;
-  margin-top: 0.35rem;
+  margin: .4rem 0 1.2rem;
+  border: 1px solid #687688;
+  border-radius: .65rem;
+  background: var(--paper);
+  padding: .75rem;
 }
 textarea {
   resize: vertical;
 }
-button {
-  background: var(--accent);
-  color: var(--paper);
+button, .prose .button {
+  display: inline-block;
+  margin-top: 1.5rem;
   border: 0;
-  font-weight: 700;
   cursor: pointer;
+  font-weight: 700;
 }
-:focus-visible {
-  outline: 3px solid var(--accent);
-  outline-offset: 3px;
+footer {
+  border-top: 1px solid var(--rule);
 }
-/* Netlify removes data-netlify during form detection. Avoid sending messages to an inactive endpoint. */
-form[data-netlify],
-.offline {
+/* Netlify strips data-netlify during form registration. */
+form[data-netlify], .offline {
   display: none;
 }
 form[data-netlify] + .offline {
   display: block;
+}
+@media print {
+  header, footer, .skip, .eyebrow { display: none }
+  .mast { background: white; color: black; padding-block: 1rem }
+  .mast .date { color: black }
+  h2 { break-after: avoid }
 }
