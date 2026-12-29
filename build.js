@@ -89,7 +89,12 @@ function links(p) {
     .join('')
 }
 function project(p, compact = false) {
-  const { id, title, category, tags, description, icon, bundle } = p
+  const { id, title, category, tags, description, icon, bundle, site } = p
+  const action = site
+    ? `<a href="${escape(site)}">Visit ${escape(title)} →</a>`
+    : compact
+      ? `<a href="/projects/#${id}">Project details →</a>`
+      : links(p)
   return `<article id="${id}" data-tags="${tags.join('|')}" ${
     bundle ? 'data-bundle="' + bundle + '"' : ''
   }>
@@ -100,9 +105,7 @@ function project(p, compact = false) {
  <div class="tags">${(compact ? tags.slice(0, 4) : tags)
    .map((t) => `<span>${t}</span>`)
    .join('')}</div>
- <div class="links">${
-   compact ? '<a href="/projects/#' + id + '">Project details →</a>' : links(p)
- }</div></div></article>`
+ <div class="links">${action}</div></div></article>`
 }
 const featured = ['hyrecar', 'crosscrew', 'beerhopper']
 const wave = Array.from(

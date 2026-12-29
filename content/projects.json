@@ -1,6 +1,7 @@
 [
   {
     "id": "crosscrew",
+    "site": "/crosscrew/",
     "bundle": "com.personal.crosswordcompanion",
     "title": "CrossCrew",
     "category": "Word games",

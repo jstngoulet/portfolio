@@ -5,6 +5,13 @@ import prices, { readPlans } from './netlify/functions/crosscrew-prices.mjs'
 import products from './netlify/functions/products.mjs'
 import projects from './content/projects.json' with { type: 'json' }
 const html = (path) => readFileSync('dist/' + path + 'index.html', 'utf8')
+test('both CrossCrew listings link directly to the product site', () => {
+  for (const path of ['', 'projects/']) {
+    const card = html(path).match(/<article id="crosscrew"[^>]*>(.*?)<\/article>/s)[1]
+    assert.deepEqual([...card.matchAll(/href="([^"]+)"/g)].map(match => match[1]), ['/crosscrew/'])
+  }
+})
+
 test('content and local destinations survive the build', () => {
   assert.ok(projects.length >= 18)
   assert.equal(new Set(projects.map((p) => p.id)).size, projects.length)
