@@ -1,7 +1,88 @@
 {
   "version": 1,
-  "revision": 3,
+  "revision": 4,
   "packs": [
+    {
+      "id": "rewind-2026",
+      "title": "2026 Rewind",
+      "subtitle": "12 months of pop culture · 15×15",
+      "enabled": true,
+      "premium": false,
+      "items": [
+        {
+          "enabled": true,
+          "title": "January · Last Call in the Mountains",
+          "level": "Medium",
+          "id": "873a46f44ce9353b54fefedd11ab89cd35ea509145d9557d4e56b3df706c0d59"
+        },
+        {
+          "enabled": true,
+          "title": "February · A Field of Cane",
+          "level": "Medium",
+          "id": "4720587e28757116af3f6b948cac82fd44f0ce72fabeeb84ba757befcbf09aca"
+        },
+        {
+          "enabled": true,
+          "title": "March · The Golden Envelope",
+          "level": "Medium",
+          "id": "3d12171bbc6635c393625d848e3f1f12341a272d39b23c3f024549b57236a510"
+        },
+        {
+          "enabled": true,
+          "title": "April · Desert Double Act",
+          "level": "Medium",
+          "id": "ad5338f2275c1d71fad42a133efa0da42b64da072089a4c2a3c93440c0a9eac3"
+        },
+        {
+          "enabled": true,
+          "title": "May · The Museum Steps",
+          "level": "Medium",
+          "id": "46973b86ec654700262f297ef76312c1b768f00ae269ccf741c7ea9d8e7e721d"
+        },
+        {
+          "enabled": true,
+          "title": "June · The Opening Kick",
+          "level": "Medium",
+          "id": "7e52a8afce34e568449a696524a506f1ea52a6774c76cf90a92a2f25abbfd893"
+        },
+        {
+          "enabled": true,
+          "title": "July · Defending the Lawn",
+          "level": "Medium",
+          "id": "8683efebf7fb63eb7d3537d6bddba6b71153e4f499ac7dd6819eaebe2297e8d3"
+        },
+        {
+          "enabled": true,
+          "title": "August · Boots in the Mud",
+          "level": "Medium",
+          "id": "7d3edb981be742478873e0599e68d24e2af6ba4be48c548a068cce7d21cd3248"
+        },
+        {
+          "enabled": true,
+          "title": "September · Two Lead Roles",
+          "level": "Medium",
+          "id": "5d37c65475652b34f57b76fee03117d612fca60bda9cdcc8cfc8c9f9a1f14a74"
+        },
+        {
+          "enabled": true,
+          "title": "October · Under the Lights",
+          "level": "Medium",
+          "id": "72cf0b9b26b4f96224e437783f9e0ddc1bc4bc5664e8b8baa08c6e7360e97eea"
+        },
+        {
+          "enabled": true,
+          "title": "November · A Different Parade Day",
+          "level": "Medium",
+          "id": "78d2323e887929c272e115ea67e37b05068fff694d65060ce4885ffc054e0cc1"
+        },
+        {
+          "enabled": true,
+          "title": "December · The Final Level",
+          "level": "Medium",
+          "id": "a626c12e2b3d93cbef9178cdfd7dc70961e0095863eaaeefb5305118e9d6af48"
+        }
+      ]
+    },
     {
       "id": "pets",
       "title": "At the Park",
