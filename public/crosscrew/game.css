@@ -131,3 +131,7 @@ nav{justify-content:center;gap:clamp(.85rem,5vw,1.55rem);font-size:.93rem}
 .phone:after{top:1.45%}.trio{margin:3rem 0 4rem}
 .plans>div+div{border-top:1px solid #ffffff44;padding-top:2.5rem}
 }
+.plus-hero{grid-template-columns:1fr 1fr;gap:6%}
+.plus-hero figure{max-width:35rem;justify-self:end}
+.plus-hero .actions{gap:1.2rem}
+@media(max-width:960px){.plus-hero{grid-template-columns:1fr;gap:2rem}}

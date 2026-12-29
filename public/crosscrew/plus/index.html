@@ -12,6 +12,7 @@
   <meta property="og:image" content="https://tizzle.dev/crosscrew/media/crosscrew-social.jpg">
   <meta property="og:description" content="Bring game night to the big screen with CrossCrew TV and AirPlay.">
   <link rel="stylesheet" href="/crosscrew/game.css">
+  <script defer src="/crosscrew/prices.js"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -21,24 +22,45 @@
 </div></header>
 <main id="main">
   <section class="night" id="plus">
-    <div class="wrap plans">
+    <div class="wrap split hero plus-hero">
       <div>
         <p class="eyebrow">Plans and pricing · US</p>
-        <h1>CrossCrew Plus</h1>
+        <h1>CrossCrew <em>Plus</em></h1>
         <p class="lead">Put the board on your TV, make puzzles from your own words and play without in-app ads.</p>
-        <p><strong>$2.99 monthly</strong> or <strong>$24.99 yearly</strong></p>
+        <p><strong data-plan-prices>See monthly and yearly prices in the app.</strong></p>
         <p class="note">Eligible new subscribers can try either plan free for 7 days. Both plans include every Plus feature.</p>
-        <div class="actions"><a class="button" href="#subscribe">How to subscribe ↓</a></div>
+        <div class="actions"><a class="button" href="#subscribe">How to subscribe ↓</a><a href="#gallery">See the features</a></div>
       </div>
-      <div>
-        <p class="eyebrow">Included with Plus</p>
-        <h2>Game night on the big screen.</h2>
-        <p>Keep the keyboard on your phone while everyone follows the clue, the grid and each player’s cursor on an AirPlay display.</p>
-        <p><a href="/crosscrew/#airplay">See CrossCrew TV in action →</a></p>
-        <p>Explore premium packs, turn a word list into a crossword or unlock personalized bonus puzzles as you solve.</p>
-      </div>
+      <figure>
+        <div class="scene airplay-demo">
+          <img class="photo" src="/crosscrew/media/airplay-living-room.jpg" width="1254" height="1254" alt="A player holds an iPhone with the crossword and keyboard open. Across the room, the TV shows the same grid and the clue for 1 Down, Organ that keeps the beat.">
+          <div class="airplay-phone preview-phone" aria-hidden="true"><img src="/crosscrew/together.jpg" alt=""><!-- Phone preview --></div>
+          <!-- TV preview -->
+        </div>
+        <figcaption><a href="/crosscrew/#airplay">Set up CrossCrew TV with AirPlay →</a></figcaption>
+      </figure>
     </div>
   </section>
+  <section class="wrap gallery" id="gallery">
+    <p class="eyebrow">Included with Plus</p>
+    <h2>From your words to game night.</h2>
+    <div class="trio">
+      <figure>
+        <div class="device phone"><img loading="lazy" width="681" height="1480" src="/crosscrew/media/create.jpg" alt="In the Garden crossword with a layout preview and editable clues for ROOT and SEED."></div>
+        <figcaption><h3>Build a crossword</h3>Start with 2–20 words. Choose a difficulty, edit the clues and try different layouts before you play.</figcaption>
+      </figure>
+      <figure>
+        <div class="device phone"><img loading="lazy" width="681" height="1480" src="/crosscrew/media/bonus.jpg" alt="A bonus puzzle collection on the Discover screen."></div>
+        <figcaption><h3>Unlock bonus puzzles</h3>Solve different boards to earn new puzzles. Find your bonus collection on Discover and pick up where you left off.</figcaption>
+      </figure>
+      <figure>
+        <div class="device phone"><img loading="lazy" width="681" height="1480" src="/crosscrew/media/rating.jpg" alt="Thumbs up and thumbs down controls on a completed bonus crossword."></div>
+        <figcaption><h3>Shape the next puzzle</h3>Rate a bonus puzzle when you finish. Your feedback helps tailor future themes and difficulty on your device.</figcaption>
+      </figure>
+    </div>
+    <p>Both plans also unlock premium packs and remove in-app ads.</p>
+  </section>
+  <div class="morning">
   <section class="wrap plans" id="subscribe" tabindex="-1">
     <div>
       <p class="eyebrow">On your iPhone or iPad</p>
@@ -58,6 +80,7 @@
       <p class="note">If you cancel, saved puzzles stay playable. Daily originals, free packs, multiplayer and standard screen mirroring remain free.</p>
     </div>
   </section>
+  </div>
 </main>
 <footer class="wrap bar"><a href="/">Justin (Tizzle) Goulet</a><nav aria-label="Resources"><a href="/crosscrew/support/">Support</a><a href="/crosscrew/privacy/">Privacy</a><a href="/crosscrew/terms/">Terms</a><a href="#top">Top ↑</a></nav></footer>
 </body>

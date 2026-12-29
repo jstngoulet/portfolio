@@ -24,10 +24,14 @@ const tv = `<div class="screen">
 const keyboard = ['QWERTYUIOP', 'ASDFGHJKL', '123 Z X C V B N M ⌫'].map(row =>
   '<div>' + (row.includes(' ') ? row.split(' ') : [...row]).map(key => tile(key)).join('') + '</div>'
 ).join('')
-const landing = 'dist/crosscrew/index.html'
-writeFileSync(landing, readFileSync(landing, 'utf8')
-  .replaceAll('<!-- TV preview -->', tv)
-  .replaceAll('<!-- Phone preview -->', board + '<div class="keys">' + keyboard + '</div>'))
+for (const pagePath of ['dist/crosscrew/index.html', 'dist/crosscrew/plus/index.html']) {
+  const screen = pagePath.includes('/plus/')
+    ? tv.replace('href="#join"', 'href="/crosscrew/#join"').replace('src="media/', 'src="/crosscrew/media/')
+    : tv
+  writeFileSync(pagePath, readFileSync(pagePath, 'utf8')
+    .replaceAll('<!-- TV preview -->', screen)
+    .replaceAll('<!-- Phone preview -->', board + '<div class="keys">' + keyboard + '</div>'))
+}
 
 const escape = (s) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;')
 const pages = {

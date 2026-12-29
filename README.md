@@ -27,3 +27,9 @@ npm test
 ```
 
 The first command previews additions. The second appends to content/reviews.json without modifying existing quotes or links. The importer skips repeats by author and date or author and text, and skips unrecognized or hidden statuses. For files without visibility information, review the entries yourself before publishing. Add missing LinkedIn profile URLs manually if desired. The importer never uploads the CSV. Only deploy the built dist folder.
+
+## CrossCrew subscription prices
+
+The homepage, Plus and terms pages load `/.netlify/functions/crosscrew-prices`. The function reads the US App Store listing for 6852985073 and matches the exact display names CrossCrew Plus Monthly and CrossCrew Plus Yearly. No credentials are sent to the browser. Netlify caches a complete pair for 15 minutes and an unavailable result for two minutes. The browser cache lasts one minute.
+
+Before launch, or if Apple omits either price, changes its page structure or renames a plan, the pages direct visitors to in-app pricing. Check the endpoint for both values at launch and after renaming products. This uses public storefront markup, not an App Store Connect API contract. The static preview server shows the fallback.

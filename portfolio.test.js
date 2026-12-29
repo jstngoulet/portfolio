@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync, statSync } from 'node:fs'
+import prices, { readPlans } from './netlify/functions/crosscrew-prices.mjs'
 import products from './netlify/functions/products.mjs'
 import projects from './content/projects.json' with { type: 'json' }
 const html = (path) => readFileSync('dist/' + path + 'index.html', 'utf8')
@@ -120,7 +121,7 @@ test('CrossCrew header links resolve across all pages and Plus targets its own p
   }
   assert.match(html('crosscrew/'), /id="plus"[^>]*>.*CrossCrew Plus plans/)
   const plans = html('crosscrew/plus/')
-  for (const text of ['<h1>CrossCrew Plus</h1>', '$2.99 monthly', '$24.99 yearly', '7 days', 'Manage Subscription']) {
+  for (const text of ['<h1>CrossCrew <em>Plus</em></h1>', 'data-plan-prices', '7 days', 'Manage Subscription']) {
     assert.ok(plans.includes(text), text)
   }
 })
@@ -139,4 +140,35 @@ test('CrossCrew phones and televisions show the same unfinished 1 Down', () => {
   const strips = [...page.matchAll(/<div class="answer">(.*?)<\/div>/g)]
   assert.deepEqual(strips.map(m => letters(m[1])), [down, down])
   assert.equal(grid.replaceAll('_', '').length, 20)
+})
+
+test('Plus displays framed features and all US prices come from the same endpoint', () => {
+  const plus = html('crosscrew/plus/')
+  assert.equal(plus.match(/class="device phone"/g).length, 3)
+  assert.match(plus, /class="scene airplay-demo"/)
+  assert.match(plus, /href="\/crosscrew\/#join"/)
+  assert.doesNotMatch(plus, /<!-- (Phone|TV) preview -->/)
+  for (const path of ['crosscrew/', 'crosscrew/terms/', 'crosscrew/plus/']) {
+    const page = html(path)
+    assert.match(page, /data-plan-prices/)
+    assert.match(page, /src="\/crosscrew\/prices.js"/)
+    assert.doesNotMatch(page, /\$\d+\.\d\d/)
+  }
+})
+
+test('Storefront requires both named US plans, with no guesses for missing or ambiguous prices', async t => {
+  const listing = items => {
+    const information = { items: [{ title: 'In-App Purchases', items }] }
+    const data = [{ data: { shelfMapping: { information } } }]
+    return '<script type="application/json" id="serialized-server-data">' + JSON.stringify({ data }) + '</script>'
+  }
+  const monthly = { leadingText: 'CrossCrew Plus Monthly', trailingText: '$3.99' }
+  const yearly = { leadingText: 'CrossCrew Plus Yearly', trailingText: '$29.99' }
+  const row = { leadingText: 'Other product', trailingText: '$1.99' }
+  assert.deepEqual(readPlans(listing([yearly, row, monthly])), { monthly: '$3.99', yearly: '$29.99' })
+  assert.equal(readPlans(listing([row, monthly])), null)
+  assert.equal(readPlans(listing([monthly, monthly, yearly])), null)
+  assert.equal(readPlans(listing([monthly, { ...yearly, trailingText: '€1.00' }])), null)
+  t.mock.method(globalThis, 'fetch', async () => new Response('Unavailable', { status: 404 }))
+  assert.equal(await (await prices()).json(), null)
 })
