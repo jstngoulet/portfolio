@@ -82,8 +82,8 @@ test('CrossCrew advertises the TV upgrade and includes the framed gameplay asset
   assert.match(page, /CrossCrew TV/)
   assert.match(page, /AirPlay/)
   assert.match(page, /class="scene airplay-demo"/)
-  assert.match(page, /class="airplay-phone"[^>]+src="together.jpg"/)
-  assert.match(page, /class="airplay-guide" href="#join"/)
+  assert.match(page, /class="airplay-phone preview-phone"[^>]*><img [^>]+src="together.jpg"/)
+  assert.match(page, /class="invite" href="#join"/)
   assert.equal(page.match(/class="device phone"/g).length, 3)
   for (const [, src] of page.matchAll(/src="([^"/][^"]*)"/g)) {
     assert.ok(statSync('dist/crosscrew/' + src).size > 0, src)
@@ -118,4 +118,20 @@ test('CrossCrew header links resolve across all pages and Plus targets its own p
     if (slug === 'support/') assert.match(header, /href="#contact">Support</)
   }
   assert.match(html('crosscrew/'), /id="plus"[^>]*><p class="eyebrow">CrossCrew Plus/)
+})
+
+test('CrossCrew phones and televisions show the same unfinished 1 Down', () => {
+  const page = html('crosscrew/')
+  const letters = markup => [...markup.matchAll(/<i[^>]*>(.*?)<\/i>/g)].map(m => m[1] || '_').join('')
+  const boards = [...page.matchAll(/<div class="board">(.*?)<\/div>/g)].map(m => m[1])
+  assert.equal(boards.length, 5)
+  assert.equal(new Set(boards).size, 1)
+  const grid = letters(boards[0])
+  assert.equal(grid.length, 25)
+  assert.ok(!grid.includes('HEART'))
+  const down = [...grid].filter((_, i) => i % 5 === 0).join('')
+  assert.equal(down, 'HE_RT')
+  const strips = [...page.matchAll(/<div class="answer">(.*?)<\/div>/g)]
+  assert.deepEqual(strips.map(m => letters(m[1])), [down, down])
+  assert.equal(grid.replaceAll('_', '').length, 20)
 })

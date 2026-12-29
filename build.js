@@ -1,9 +1,34 @@
-import { cpSync, mkdirSync, writeFileSync } from 'node:fs'
+import { readFileSync, cpSync, mkdirSync, writeFileSync } from 'node:fs'
 import projects from './content/projects.json' with { type: 'json' }
 import reviews from './content/reviews.json' with { type: 'json' }
 import skills from './content/skills.json' with { type: 'json' }
 
 cpSync('public', 'dist', { recursive: true })
+// Render every device from one in-progress game. The answer strip reads column one.
+const grid = ['HE RT', 'EMBER', '    E', 'RESIN', 'TREND']
+const cursors = { 6: 'jay', 17: 'mia', 23: 'rae' }
+const cells = [...grid.join('')]
+const progress = cells.filter(c => c !== ' ').length * 4
+const tile = (c, cls) => `<i${cls ? ' class="' + cls + '"' : ''}>${c.trim()}</i>`
+const board = `<div class="board">${cells.map((c, i) => tile(c, cursors[i])).join('')}</div>`
+const answer = grid.map(row => tile(row[0])).join('')
+const tv = `<div class="screen">
+  <div class="clue" aria-hidden="true">
+    <span>${progress}% filled · 4 players</span>
+    <div><b>1 Down</b>Organ that keeps<br>the beat</div>
+    <div class="answer">${answer}</div>
+  </div>
+  ${board}
+  <a class="invite" href="#join" aria-label="See how to join a game"><img alt="" src="media/instructions.svg">How to join</a>
+</div>`
+const keyboard = ['QWERTYUIOP', 'ASDFGHJKL', '123 Z X C V B N M ⌫'].map(row =>
+  '<div>' + (row.includes(' ') ? row.split(' ') : [...row]).map(key => tile(key)).join('') + '</div>'
+).join('')
+const landing = 'dist/crosscrew/index.html'
+writeFileSync(landing, readFileSync(landing, 'utf8')
+  .replaceAll('<!-- TV preview -->', tv)
+  .replaceAll('<!-- Phone preview -->', board + '<div class="keys">' + keyboard + '</div>'))
+
 const escape = (s) => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;')
 const pages = {
   '': 'Home',

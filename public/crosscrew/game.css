@@ -47,15 +47,15 @@ p,ol,.trio figcaption{font-size:clamp(1.03rem,1.35vw,1.17rem);margin-top:1.2rem;
 .clue b{display:block;color:#a6ccff;font:700 2cqw system-ui;margin-bottom:.55cqw}
 .answer,.board{display:grid;grid-template-columns:repeat(5,1fr);gap:.22cqw;color:#131b2a}
 .answer{width:65%;margin:auto}
-.screen i{display:grid;place-items:center;aspect-ratio:1;background:#a4c6f1;font:600 3.45cqw system-ui;border-radius:.3cqw}
+.screen i,:where(.preview-phone) .board i{display:grid;place-items:center;aspect-ratio:1;background:#a4c6f1;font:600 3.45cqw system-ui;border-radius:.3cqw}
 .board{width:43.6%;counter-reset:no}
 .board i{position:relative;border-radius:0;font-size:5.1cqw;background:#fff}
 .board i:nth-child(5n+1){background:#accdf4}
-.board i:nth-child(11){background:var(--gold)}
+.answer i:empty,.board i:nth-child(11){background:var(--gold)}
 .board i:nth-child(-n+5)::before,.board i:nth-child(5n+1)::before{position:absolute;top:0;left:5%;counter-increment:no;content:counter(no);font:600 1.75cqw system-ui}
 .board .jay{--mark:#00abcd}.board .mia{--mark:#ae33cb}.board .rae{--mark:#ed264e}
 .board i[class]{box-shadow:inset 0 0 0 .65cqw var(--mark)}
-.invite{position:absolute;left:3.5%;bottom:6%;display:flex;align-items:center;gap:1.3cqw;font-size:1.85cqw;color:#ddd}
+.invite{position:absolute;left:3.5%;bottom:6%;display:flex;align-items:center;gap:1.3cqw;font:500 1.85cqw system-ui;color:#ddd;text-decoration:none}
 .invite img{width:9cqw}
 .setup{grid-template-columns:1fr 1.06fr;gap:5%}
 ol{padding:0;list-style:none;counter-reset:step}
@@ -66,9 +66,19 @@ li:before{content:counter(step);position:absolute;left:0;top:.15rem;font:bold 1.
 .device img{width:100%}
 .airplay-phone{position:absolute;left:19.98%;top:43.87%;width:19.4%;height:42.32%;border-radius:14% / 6.5%;filter:brightness(.98)}
 .airplay-demo:after{content:"";position:absolute;top:44.5%;left:26.87%;width:5.6%;height:1.52%;border-radius:100vw;background:#09090b}
-.airplay-guide{position:absolute;left:20.62%;top:31.46%;width:5.73%;background:white}
-.airplay-guide img{width:100%}
-.airplay-guide:before{content:"";position:absolute;inset:-25%}
+/* Same screen elements, fitted to the two photographed displays. */
+.airplay-demo .screen{inset:5.35% 13.8% 60.3% 17.9%;padding:0 2.1%}
+.airplay-demo .invite img{width:9.6cqw}
+.preview-phone{container-type:inline-size;overflow:hidden}
+.preview-phone img{width:100%;height:100%}
+.preview-phone .board{position:absolute;inset:17.8% 3.65% auto;width:92.7%;background:#51545a;gap:.28cqw;padding:.28cqw}
+.preview-phone .board i{outline:.5px solid #656672;font:650 9cqw system-ui;border-radius:0}
+.preview-phone .board i:before{font-size:3.25cqw}
+.preview-phone .board i[class]{box-shadow:inset 0 0 0 1.1cqw var(--mark)}
+.keys{position:absolute;inset:79% 0 0;background:#f6f5ef;padding:1.5cqw 1.8cqw;display:grid;grid-template-rows:repeat(3,10.7cqw);gap:1.7cqw}
+.keys div{display:flex;justify-content:center;gap:1.1cqw}
+.keys i{display:grid;place-items:center;width:8.6cqw;background:white;color:#111;font:600 4.5cqw system-ui;border-radius:1.3cqw;box-shadow:0 .35cqw .55cqw #0003}
+.keys div:last-child i:is(:first-child,:last-child){width:12cqw;font-size:3.6cqw}
 .morning{background:#efe7d7}
 .morning .split{grid-template-columns:1.17fr 1fr}
 .morning p:last-of-type{margin-bottom:1rem}
