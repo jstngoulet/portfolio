@@ -81,7 +81,9 @@ test('CrossCrew advertises the TV upgrade and includes the framed gameplay asset
   assert.match(page, /Standard screen mirroring is free/)
   assert.match(page, /CrossCrew TV/)
   assert.match(page, /AirPlay/)
-  assert.match(page, /class="tablet device"/)
+  assert.match(page, /class="scene airplay-demo"/)
+  assert.match(page, /class="airplay-phone"[^>]+src="together.jpg"/)
+  assert.match(page, /class="airplay-guide" href="#join"/)
   assert.equal(page.match(/class="device phone"/g).length, 3)
   for (const [, src] of page.matchAll(/src="([^"/][^"]*)"/g)) {
     assert.ok(statSync('dist/crosscrew/' + src).size > 0, src)

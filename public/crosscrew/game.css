@@ -52,15 +52,18 @@ p,ol,.trio figcaption{font-size:clamp(1.03rem,1.35vw,1.17rem);margin-top:1.2rem;
 .board i[class]{box-shadow:inset 0 0 0 .65cqw var(--mark)}
 .invite{position:absolute;left:3.5%;bottom:6%;display:flex;align-items:center;gap:1.3cqw;font-size:1.85cqw;color:#ddd}
 .invite img{width:9cqw}
-.setup{grid-template-columns:1fr .84fr;gap:9%}
+.setup{grid-template-columns:1fr 1.06fr;gap:5%}
 ol{padding:0;list-style:none;counter-reset:step}
 li{position:relative;margin-block:1rem;padding-left:3rem;counter-increment:step}
 li:before{content:counter(step);position:absolute;left:0;top:.15rem;font:bold 1.15rem/2rem Georgia,serif;background:#ffdb8d;border-radius:50%;width:2rem;text-align:center}
 .note{font-size:.94rem;opacity:.85}
 .device{position:relative;box-shadow:0 0 0 2px #636772,0 0 0 4px #252831,0 1.7rem 2.4rem -1.1rem #0c214654;background:#0c0d10;overflow:hidden;justify-self:center}
 .device img{width:100%}
-.tablet{width:min(92%,25rem);padding:4%;border-radius:8% / 6%;transform:rotate(3deg)}
-.tablet img{border-radius:4% / 3%}
+.airplay-phone{position:absolute;left:19.98%;top:43.87%;width:19.4%;height:42.32%;border-radius:14% / 6.5%;filter:brightness(.98)}
+.airplay-demo:after{content:"";position:absolute;top:44.5%;left:26.87%;width:5.6%;height:1.52%;border-radius:100vw;background:#09090b}
+.airplay-guide{position:absolute;left:20.62%;top:31.46%;width:5.73%;background:white}
+.airplay-guide img{width:100%}
+.airplay-guide:before{content:"";position:absolute;inset:-25%}
 .morning{background:#efe7d7}
 .morning .split{grid-template-columns:1.17fr 1fr}
 .morning p:last-of-type{margin-bottom:1rem}
@@ -90,7 +93,7 @@ footer.bar{padding-block:2rem}
 .hero>div,.hero figure,.morning .split>*{max-width:42rem;width:100%;margin:auto}
 h1{font-size:clamp(2rem,10.3vw,4rem)}
 .hero>div{text-align:center}.lead{margin-inline:auto}.actions{justify-content:center}
-.setup{gap:4%;grid-template-columns:1.1fr .9fr}
+.setup{gap:4%;grid-template-columns:1fr 1fr}
 .trio{gap:3%}.phone{width:84%}
 }
 @media(max-width:720px){
@@ -100,7 +103,13 @@ nav{justify-content:center;gap:clamp(.85rem,5vw,1.55rem);font-size:.93rem}
 .brand img{width:35px;height:35px}.brand{font-size:1.45rem}
 .hero{padding:2.6rem 0}.eyebrow{font-size:.69rem}.actions{gap:1.2rem;font-size:.94rem}.button{padding:.75rem 1rem}
 .setup,.plans,.trio{grid-template-columns:1fr;gap:3rem}
-.tablet{width:min(82%,21rem);padding:3%}
+.setup{gap:1.6rem}
+.setup>div:first-child{display:contents}
+.setup h2{margin-top:-1rem}
+.setup .airplay-demo{grid-row:3}
+.setup p,.setup ol{margin-block:0}
+.setup li:first-child{margin-top:0}
+.setup li:last-child{margin-bottom:0}
 .morning .scene{order:2}
 .phone{width:min(71%,15rem);padding:0;border:7px solid #0c0d10}
 .phone:after{top:1.45%}.trio{margin:3rem 0 4rem}
