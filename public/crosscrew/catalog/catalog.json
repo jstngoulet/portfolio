@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "revision": 4,
+  "revision": 5,
   "packs": [
     {
       "id": "rewind-2026",
       "title": "2026 Rewind",
-      "subtitle": "12 months of pop culture · 15×15",
+      "subtitle": "12 fully crossed 15×15 puzzles",
       "enabled": true,
       "premium": false,
       "items": [
@@ -13,73 +13,73 @@
           "enabled": true,
           "title": "January · Last Call in the Mountains",
           "level": "Medium",
-          "id": "873a46f44ce9353b54fefedd11ab89cd35ea509145d9557d4e56b3df706c0d59"
+          "id": "3cca8404511cec6a5a67b463399dcd616aead9a348103451b94d310dea3bac44"
         },
         {
           "enabled": true,
           "title": "February · A Field of Cane",
           "level": "Medium",
-          "id": "4720587e28757116af3f6b948cac82fd44f0ce72fabeeb84ba757befcbf09aca"
+          "id": "641f9d3f2565b6cfd0d9db65f54024c209ecc9981c0fb4df425e28058bf4d2e7"
         },
         {
           "enabled": true,
           "title": "March · The Golden Envelope",
           "level": "Medium",
-          "id": "3d12171bbc6635c393625d848e3f1f12341a272d39b23c3f024549b57236a510"
+          "id": "20e78beebfea1e2d8233e2c4dfbc84374e9eb8a6d55550319317065b2d146d76"
         },
         {
           "enabled": true,
           "title": "April · Desert Double Act",
           "level": "Medium",
-          "id": "ad5338f2275c1d71fad42a133efa0da42b64da072089a4c2a3c93440c0a9eac3"
+          "id": "7932353a18901e852b70b54e55cf6b62cbc883d1cdbaad3ca44c6db93c9c3917"
         },
         {
           "enabled": true,
           "title": "May · The Museum Steps",
           "level": "Medium",
-          "id": "46973b86ec654700262f297ef76312c1b768f00ae269ccf741c7ea9d8e7e721d"
+          "id": "d1833d4b4aac3b2b5496f9f9a83585e7c8a83c8605f8c0bc200f450b7b0aedcf"
         },
         {
           "enabled": true,
           "title": "June · The Opening Kick",
           "level": "Medium",
-          "id": "7e52a8afce34e568449a696524a506f1ea52a6774c76cf90a92a2f25abbfd893"
+          "id": "800a83e9606b7451eb568a6ddd74999bf4e3d9a29deccdedd6c78445bc0eba23"
         },
         {
           "enabled": true,
           "title": "July · Defending the Lawn",
           "level": "Medium",
-          "id": "8683efebf7fb63eb7d3537d6bddba6b71153e4f499ac7dd6819eaebe2297e8d3"
+          "id": "c3bc101aefdd696c8b26799fefe27372a16f9bea6f58dc18a54d701da98874a4"
         },
         {
           "enabled": true,
           "title": "August · Boots in the Mud",
           "level": "Medium",
-          "id": "7d3edb981be742478873e0599e68d24e2af6ba4be48c548a068cce7d21cd3248"
+          "id": "d742ae4ab8b2215a39e9054417dbae0585a12db30033ba273f6fdea627a5e79e"
         },
         {
           "enabled": true,
           "title": "September · Two Lead Roles",
           "level": "Medium",
-          "id": "5d37c65475652b34f57b76fee03117d612fca60bda9cdcc8cfc8c9f9a1f14a74"
+          "id": "2d9b419d1b10859a3b5ae68d6d850541692ea25dca1c0c5e67f352752e3afdd9"
         },
         {
           "enabled": true,
           "title": "October · Under the Lights",
           "level": "Medium",
-          "id": "72cf0b9b26b4f96224e437783f9e0ddc1bc4bc5664e8b8baa08c6e7360e97eea"
+          "id": "4db5eef4d471d675a608127cf03cab7a6a9f653d5410c709457572bd095e3faa"
         },
         {
           "enabled": true,
           "title": "November · A Different Parade Day",
           "level": "Medium",
-          "id": "78d2323e887929c272e115ea67e37b05068fff694d65060ce4885ffc054e0cc1"
+          "id": "620ad492205e1a59b1f77680622cf92855f43bff3a977e7ec09dd3e8d0b8572f"
         },
         {
           "enabled": true,
           "title": "December · The Final Level",
           "level": "Medium",
-          "id": "a626c12e2b3d93cbef9178cdfd7dc70961e0095863eaaeefb5305118e9d6af48"
+          "id": "4a67c9755557f88623a863be687579d668411b5e4b53c04dc61f2ec5a1b84e33"
         }
       ]
     },
