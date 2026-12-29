@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "revision": 2,
+  "revision": 3,
   "packs": [
     {
       "id": "pets",
@@ -13,7 +13,7 @@
           "enabled": true,
           "title": "Play Ball",
           "level": "Mini",
-          "id": "e7d63e95475723829bae4f802862a57ed6233eec68941ea9349e6f5da8b2c1d5"
+          "id": "ac623b363de7ce5c51d42d05f4e00a5c69d5fcde0220f0c746f597d14b1a3075"
         }
       ]
     },
