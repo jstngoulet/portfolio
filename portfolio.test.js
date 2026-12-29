@@ -16,6 +16,7 @@ test('content and local destinations survive the build', () => {
     'recommendations/',
     'projects/',
     'crosscrew/',
+    'crosscrew/plus/',
     'crosscrew/privacy/',
     'crosscrew/terms/',
     'crosscrew/support/',
@@ -104,7 +105,7 @@ test('CrossCrew support and policy pages share the product navigation and theme'
 })
 
 test('CrossCrew header links resolve across all pages and Plus targets its own plan', () => {
-  for (const slug of ['', 'privacy/', 'terms/', 'support/', 'support/thanks/']) {
+  for (const slug of ['', 'plus/', 'privacy/', 'terms/', 'support/', 'support/thanks/']) {
     const path = 'crosscrew/' + slug
     const header = html(path).match(/<header>.*?<\/header>/s)[0]
     const links = [...header.matchAll(/href="([^"]+)"/g)]
@@ -114,10 +115,14 @@ test('CrossCrew header links resolve across all pages and Plus targets its own p
       const destination = html(pathname.slice(1))
       if (hash) assert.equal(destination.split('id="' + hash.slice(1) + '"').length, 2, path + href)
     }
-    assert.match(header, /#plus">Plus</)
+    assert.ok(header.includes(slug === 'plus/' ? 'href="#subscribe">Plus<' : 'href="/crosscrew/plus/">Plus<'))
     if (slug === 'support/') assert.match(header, /href="#contact">Support</)
   }
-  assert.match(html('crosscrew/'), /id="plus"[^>]*><p class="eyebrow">CrossCrew Plus/)
+  assert.match(html('crosscrew/'), /id="plus"[^>]*>.*CrossCrew Plus plans/)
+  const plans = html('crosscrew/plus/')
+  for (const text of ['<h1>CrossCrew Plus</h1>', '$2.99 monthly', '$24.99 yearly', '7 days', 'Manage Subscription']) {
+    assert.ok(plans.includes(text), text)
+  }
 })
 
 test('CrossCrew phones and televisions show the same unfinished 1 Down', () => {

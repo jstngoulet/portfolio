@@ -18,6 +18,7 @@ nav{font-size:.94rem}
 header nav{flex-wrap:wrap;justify-content:center;gap:0 clamp(.15rem,1vw,1rem)}
 header nav a{display:grid;place-items:center;min-height:44px;min-width:44px;padding-inline:clamp(.3rem,.7vw,.65rem);border-radius:.6rem}
 header nav a:is(:hover,:focus-visible,:active){background:#ffffff18;color:var(--gold)}
+header nav [aria-current]{color:var(--gold)}
 #plus,#contact{scroll-margin-top:2rem}
 :is(#airplay,#features,#plus):target .eyebrow{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:.4em}
 .brand{font:bold 1.7rem Georgia,serif;gap:.65rem;letter-spacing:-.05em}
