@@ -15,6 +15,7 @@ test('content and local destinations survive the build', () => {
     'about/',
     'recommendations/',
     'projects/',
+    'crosscrew/',
     'crosscrew/privacy/',
     'crosscrew/terms/',
     'crosscrew/support/',
@@ -73,4 +74,17 @@ test('portfolio and error pages use the JG icon set', () => {
     const png = readFileSync('dist' + icon.src.split('?')[0])
     assert.equal(icon.sizes, png.readUInt32BE(16) + 'x' + png.readUInt32BE(20))
   }
+})
+
+test('CrossCrew advertises the TV upgrade and includes the framed gameplay assets', () => {
+  const page = html('crosscrew/')
+  assert.match(page, /Standard screen mirroring is free/)
+  assert.match(page, /CrossCrew TV/)
+  assert.match(page, /AirPlay/)
+  assert.match(page, /class="tablet device"/)
+  assert.equal(page.match(/class="device phone"/g).length, 3)
+  for (const [, src] of page.matchAll(/src="([^"/][^"]*)"/g)) {
+    assert.ok(statSync('dist/crosscrew/' + src).size > 0, src)
+  }
+  assert.ok(statSync('dist/crosscrew/media/crosscrew-social.jpg').size > 0)
 })
