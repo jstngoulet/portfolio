@@ -135,3 +135,10 @@ nav{justify-content:center;gap:clamp(.85rem,5vw,1.55rem);font-size:.93rem}
 .plus-hero figure{max-width:35rem;justify-self:end}
 .plus-hero .actions{gap:1.2rem}
 @media(max-width:960px){.plus-hero{grid-template-columns:1fr;gap:2rem}}
+.tv-welcome{grid-template-columns:2fr 3fr;gap:5%}
+.setup+.tv-welcome,.tv-welcome+.gallery{border-top:1px solid var(--rule)}
+.tv-welcome figure{min-width:0}
+.tv-frame{display:block;position:relative;border:clamp(4px,.5vw,8px) solid #090b10;border-radius:.6rem;box-shadow:0 0 0 2px #484b53,0 1.5rem 2rem -1.2rem #12234177;cursor:zoom-in}
+.tv-frame:after{content:"";position:absolute;top:100%;left:32%;width:36%;height:7%;background:linear-gradient(#080b10,#363942);clip-path:polygon(35% 0,65% 0,65% 76%,100% 82%,100% 100%,0 100%,0 82%,35% 76%)}
+.tv-welcome figcaption{text-align:center;color:#43536c;font-size:.9rem;margin-top:calc(5% + 1rem)}
+@media(max-width:960px){.tv-welcome{grid-template-columns:1fr;gap:2rem;max-width:42rem}}

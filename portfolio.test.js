@@ -179,3 +179,15 @@ test('Storefront requires both named US plans, with no guesses for missing or am
   t.mock.method(globalThis, 'fetch', async () => new Response('Unavailable', { status: 404 }))
   assert.equal(await (await prices()).json(), null)
 })
+
+test('Both CrossCrew pages preview the pre-game stats and explain when to join', () => {
+  for (const path of ['crosscrew/', 'crosscrew/plus/']) {
+    const page = html(path)
+    assert.match(page, /href="#welcome"/)
+    assert.match(page, /id="welcome"/)
+    assert.match(page, /class="tv-frame" href="\/crosscrew\/media\/tv-welcome.png"/)
+    assert.match(page, /solved puzzles, 3 in progress and 1,248 squares filled/)
+    assert.match(page, /opens a puzzle and sharing is on, scan the QR code/)
+    assert.match(page, /href="\/crosscrew\/#join"/)
+  }
+})

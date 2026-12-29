@@ -24,11 +24,27 @@ const tv = `<div class="screen">
 const keyboard = ['QWERTYUIOP', 'ASDFGHJKL', '123 Z X C V B N M ⌫'].map(row =>
   '<div>' + (row.includes(' ') ? row.split(' ') : [...row]).map(key => tile(key)).join('') + '</div>'
 ).join('')
+const welcome = `<section class="wrap split tv-welcome" id="welcome" aria-labelledby="tv-heading">
+    <div>
+      <p class="eyebrow">CrossCrew TV · Plus</p>
+      <h2 id="tv-heading">Before the first clue.</h2>
+      <p>While you pick a puzzle on your iPhone, the TV shows how many puzzles you’ve solved, how many are in progress and how many squares you’ve filled.</p>
+      <p><strong>Ready to join?</strong> Once the host opens a puzzle and sharing is on, scan the QR code on the TV and enter a nickname. If approval is on, the host lets you in.</p>
+      <p><a href="/crosscrew/#join">See Wi-Fi and Bluetooth options →</a></p>
+    </div>
+    <figure>
+      <a class="tv-frame" href="/crosscrew/media/tv-welcome.png" aria-label="Enlarge the CrossCrew TV welcome screen">
+        <img loading="lazy" src="/crosscrew/media/tv-welcome.png" width="1920" height="1080" alt="CrossCrew TV shows 24 solved puzzles, 3 in progress and 1,248 squares filled. Friends can scan the code once the puzzle opens.">
+      </a>
+      <figcaption>CrossCrew TV welcome screen · Sample stats</figcaption>
+    </figure>
+  </section>`
 for (const pagePath of ['dist/crosscrew/index.html', 'dist/crosscrew/plus/index.html']) {
   const screen = pagePath.includes('/plus/')
     ? tv.replace('href="#join"', 'href="/crosscrew/#join"').replace('src="media/', 'src="/crosscrew/media/')
     : tv
   writeFileSync(pagePath, readFileSync(pagePath, 'utf8')
+    .replace('<!-- TV welcome -->', welcome)
     .replaceAll('<!-- TV preview -->', screen)
     .replaceAll('<!-- Phone preview -->', board + '<div class="keys">' + keyboard + '</div>'))
 }
