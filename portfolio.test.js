@@ -102,3 +102,20 @@ test('CrossCrew support and policy pages share the product navigation and theme'
     assert.doesNotMatch(page, /mailto:/)
   }
 })
+
+test('CrossCrew header links resolve across all pages and Plus targets its own plan', () => {
+  for (const slug of ['', 'privacy/', 'terms/', 'support/', 'support/thanks/']) {
+    const path = 'crosscrew/' + slug
+    const header = html(path).match(/<header>.*?<\/header>/s)[0]
+    const links = [...header.matchAll(/href="([^"]+)"/g)]
+    assert.equal(links.length, 5)
+    for (const [, href] of links) {
+      const { pathname, hash } = new URL(href, 'https://tizzle.dev/' + path)
+      const destination = html(pathname.slice(1))
+      if (hash) assert.equal(destination.split('id="' + hash.slice(1) + '"').length, 2, path + href)
+    }
+    assert.match(header, /#plus">Plus</)
+    if (slug === 'support/') assert.match(header, /href="#contact">Support</)
+  }
+  assert.match(html('crosscrew/'), /id="plus"[^>]*><p class="eyebrow">CrossCrew Plus/)
+})
