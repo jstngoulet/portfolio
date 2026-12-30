@@ -45,14 +45,78 @@
     <div class="wrap reading">
       <p class="eyebrow">Your data</p>
       <h1>Privacy Policy</h1>
-      <p class="date">Last updated <time datetime="2026-12-29">December 29, 2026</time></p>
+      <p class="date">Effective <time datetime="2026-12-30">December 30, 2026</time></p>
     </div>
   </div>
   <div class="wrap reading prose">
       <p class="lead">
-        You can solve puzzles on your own without creating a CrossCrew account. Your progress stays
-        on your device unless you share it or use an online feature. Sharing app activity is
-        optional and starts off.
+        You can solve puzzles in the app on your own without creating a CrossCrew account. Your progress stays
+        on your device unless you share it or use an online feature. Optional Google Analytics starts off. Features vary by version and device.
+        Signed-in services process account and gameplay data even when analytics is off.
+      </p>
+
+      <h2 id="marketplace">Marketplace accounts and synced puzzles</h2>
+      <p><strong>CrossCrew 2.0 preview.</strong> The marketplace, account sync, online leaderboards
+        and friend alerts described here apply to preview versions that offer these features.</p>
+      <p>
+        Your public username appears on puzzles and sets you publish. CrossCrew stores
+        your account, a password hash or passkey registration, and any game profiles you link.
+        A session cookie normally keeps you signed in for up to 24 hours. Private test accounts may stay signed in longer. On supported devices,
+        signing in with a password may also register a passkey through your credential provider.
+        CrossCrew stores the public key. Your biometric information stays with your device.
+        CrossCrew uses subscription status, transaction identifiers and expiration dates to check Plus access.
+      </p>
+      <p>
+        When you connect a gaming profile in the app, that device can save your multiplayer
+        results to your private account. The service compares scores without other players’ names to calculate badges.
+        It keeps your game identifier, game mode, group size, save date, outcome, scores and badges.
+        It discards other players’ scores after comparison. The app can queue results on your device
+        while offline. Disconnect the gaming profile in Account to stop new saves.
+        Previously saved results stay in your account.
+      </p>
+      <p>
+        Friend requests and connections use your username. If you block a creator, we save
+        that choice on your account to hide their listings and prevent new friend requests.
+        You can unblock them later. An invitation shares a private game
+        link with the invited friend for up to ten minutes. If you enable iPhone alerts, CrossCrew
+        saves an Apple push token and alert choices for this sign-in. Apple delivers invitations
+        and score alerts that can show a username, puzzle title or score difference on your lock screen.
+        Change your alert choices in the app or notification settings on your device.
+      </p>
+      <p>
+        If you share a leaderboard score, members can see your username, first solo score and
+        breakdown if you rank in the top five. Shared scores also contribute to percentile comparisons.
+        Hiding your score removes it from public rankings but keeps the result on your account.
+      </p>
+      <p>
+        We use the latest signed-in marketplace visit and synced puzzle edits to count players over the past 24 hours.
+        Active now ranks unfinished puzzles edited in the last five minutes when at least five players have been active.
+        Most popular ranks puzzles by distinct players who started them. Neither list identifies solvers.
+        The marketplace saves your drafts, submissions, puzzle library and progress to your account.
+        Your browser may keep pending edits locally until they sync. If you share feedback,
+        CrossCrew stores your solve time and optional difficulty rating. Combined results
+        help estimate difficulty for players and puzzle builders. CrossCrew also records star
+        ratings, recommendations and reports with your account. Creators can see combined starts,
+        finishes, solve times, recommendations and issue counts. Small groups may make activity recognizable.
+      </p>
+      <p>
+        Generated puzzles stay on your device unless you share them. Submitting a marketplace
+        listing sends the grid, clues, answers, title, description, difficulty and a puzzle
+        identifier to CrossCrew for review. After approval, other members can see your public
+        username and download the puzzle, including its answers. Your personal progress,
+        solve times and private ratings are excluded from the submission. Withdrawing a
+        listing stops new downloads. Existing copies may remain on other devices.
+      </p>
+      <p>
+        In marketplace versions, open Account and choose Delete account. Sign in again and
+        type your username to confirm. This removes your CrossCrew account, sign-ins, gaming links,
+        synced results and published puzzles from the active marketplace. Deletion does not
+        cancel a store subscription or erase other players’ copies, local downloads or saved
+        credentials in a password manager.
+      </p>
+      <p>
+        Deleting the app or clearing your browser does not delete account records.
+        For help with account data, use the <a href="/crosscrew/support/#contact">support form</a>.
       </p>
 
       <h2>What stays on your device</h2>
@@ -60,6 +124,14 @@
         CrossCrew saves puzzles, answers, preferences, ratings and word lists locally. It uses
         ratings to personalize future puzzles and can use on-device models to generate clues. Your
         device backup settings may include app data.
+      </p>
+      <p>
+        With daily current events enabled, compatible Apple devices can request public
+        stories from Wikipedia and NASA. Those sites receive standard connection details,
+        including your IP address. Apple Intelligence selects related crossword vocabulary on your device.
+        CrossCrew uses recent solo scores to choose difficulty and keeps the source
+        link with the puzzle locally. It does not send your scores, word lists or
+        answers to either site. You can turn this off under Generated.
       </p>
       <p>
         Voice entry uses your microphone and on-device speech recognition. CrossCrew does not upload
@@ -86,7 +158,9 @@
         receives web requests including IP addresses.
       </p>
       <p>
-        Game Center matches and challenges use Apple’s services. Apple and participants may receive
+        Game Center matches and challenges use Apple’s services. On supported Android builds,
+        Google Play Games processes linked player identifiers and scores. Casting loads the CrossCrew
+        receiver and Google Cast software on your display. Apple and participants may receive
         player identifiers, display names, scores and match data, including puzzle solutions. Other
         players can keep copies of what you share.
       </p>
@@ -132,13 +206,13 @@
 
       <h2>Ads and optional analytics</h2>
       <p>
-        The free version requests non-personalized ads through Google AdMob for ad delivery, measurement and fraud prevention.
+        On iOS, the free version requests non-personalized ads through Google AdMob for ad delivery, measurement and fraud prevention.
         Google may process IP addresses, approximate location, device identifiers, ad interactions,
         crash reports and performance data. Plus removes in-app ads. Where available, open
         <strong>Privacy → Ad privacy choices</strong> to review your choices.
       </p>
       <p>
-        In the library menu, open <strong>Privacy → Share app activity</strong> to turn Google
+        On iOS, open <strong>Privacy → Share app activity</strong> to turn Google
         Analytics on or off. When enabled, CrossCrew measures feature use, ad interactions,
         checkout, trials and subscription changes. Data can include plan, price, currency,
         transaction and app identifiers, device details and approximate location. CrossCrew keeps a
@@ -151,7 +225,27 @@
         See <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.
       </p>
 
+      <h2>Browser privacy signals</h2>
+      <p>
+        The CrossCrew marketplace and support pages use no cross-site advertising trackers.
+        They work the same with Do Not Track or Global Privacy Control enabled. These signals do
+        not change account sync or in-app ad settings. Providers such as Google may collect device
+        or network information across services as described in their policies.
+      </p>
+      <h2>Children’s privacy</h2>
+      <p>
+        CrossCrew is for a general audience. Children under 13 should not create accounts,
+        post puzzles or send personal information. If you think a child has shared personal
+        information, use the support form below. Leave out the child’s real name and contact details.
+      </p>
       <h2>Retention and deletion</h2>
+      <p>
+        The marketplace checks for expired sign-ins, associated alert tokens, invitation links and
+        visit records at startup or during regular cleanup. Visits expire after 24 hours. This does
+        not erase saved edits. Account records, linked profiles, puzzles, ratings, game history and
+        moderation records can persist until removed or a deletion request is processed.
+        Records needed to resolve a dispute, prevent abuse or meet legal duties may be retained longer.
+      </p>
       <p>
         Deleting the app removes its local data, including saved puzzles. Clear your browser’s site
         data to remove stored guest controls and session data. Deleting the app does not cancel a
@@ -166,8 +260,10 @@
         correspondence as needed to resolve your request or meet legal obligations.
       </p>
       <p>
-        For access, correction or deletion requests, contact me below. Please identify the feature
-        involved so I can help locate the information or direct you to the service that holds it.
+        Choose “Privacy or data request” on the support form to request access, a copy,
+        correction, deletion of data or your account, or to appeal a decision. Include the feature
+        and public username if relevant. Do not send a password, passkey, receipt or invitation link.
+        I may need to verify account ownership before making changes.
         I’ll post revisions here with an updated date.
       </p>
       <h2 id="contact">Contact CrossCrew</h2>
