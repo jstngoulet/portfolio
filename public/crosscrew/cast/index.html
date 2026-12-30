@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>CrossCrew TV</title>
+<link rel="stylesheet" href="tv.css">
+</head>
+<body>
+<header><img src="../icon.png" alt="">CrossCrew <b>TV</b><span id="title"></span></header>
+<main id="welcome">
+<section><small>THIS DEVICE</small><h1>Ready for a crossword?</h1>
+<p>Choose a puzzle in CrossCrew on your Android phone. Keep the app open while you play.</p>
+<p>Friends can open Join and scan the code on this TV.</p></section>
+<aside><strong id="solved">—</strong> solved <strong id="active">—</strong> in progress</aside>
+</main>
+<main hidden id="game">
+<section id="focus">
+<article><small id="label"></small><h2 id="clue"></h2></article>
+<div id="word"></div>
+<footer><img id="qr" hidden alt="Game invitation"><div><strong id="join"></strong><p id="players"></p></div></footer>
+</section>
+<div id="board"></div>
+</main>
+<script src="tv.js"></script>
+<script src="https://www.gstatic.com/cast/sdk/libs/caf_receiver/v3/cast_receiver_framework.js"></script>
+<script src="receiver.js"></script>
+</body></html>
