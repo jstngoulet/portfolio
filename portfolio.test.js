@@ -5,6 +5,11 @@ import prices, { readPlans } from './netlify/functions/crosscrew-prices.mjs'
 import products from './netlify/functions/products.mjs'
 import projects from './content/projects.json' with { type: 'json' }
 const html = (path) => readFileSync('dist/' + path + 'index.html', 'utf8')
+test('the homepage and bio identify Justin as Tizzle', () => {
+  assert.match(html(''), /<h1>Justin “Tizzle” Goulet<\/h1>/)
+  assert.match(html('about/'), /Justin Goulet, also known as Tizzle/)
+})
+
 for (const [id, url] of [
   ['crosscrew', '/crosscrew/'],
   ['beerhopper', 'https://www.beerhopper.com/'],

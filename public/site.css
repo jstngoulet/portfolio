@@ -470,6 +470,9 @@ cite {
   margin-top: 16px;
   font-size: 0.92rem;
 }
+.hero h1 {
+  font-size: min(6vw, 5rem);
+}
 @media (max-width: 870px) {
   .hero svg {
     opacity: 0.23;
@@ -510,7 +513,7 @@ cite {
     font-size: 0.73rem;
   }
   .hero h1 {
-    font-size: 13vw;
+    font-size: 8.8vw;
   }
   .hero p {
     max-width: 100%;

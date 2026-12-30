@@ -133,7 +133,7 @@ page(
   `<section class="hero">
 <svg aria-hidden="true" viewBox="0 0 690 480" fill="none" stroke="currentColor">${wave}</svg>
 <div><small>Senior iOS Developer at Intuit</small>
-<h1>Justin Goulet</h1>
+<h1>Justin “Tizzle” Goulet</h1>
 <p>On Intuit’s Identity Native team, I work on passkeys, SIM-based authentication, and other ways to verify identity on iOS. Previously, I built HyreCar’s first iOS app and led mobile engineering at HyreCar by Getaround.</p>
 ${social}</div></section>
 <section id="projects"><div class="section-title"><h2>Selected work</h2><a href="/projects/">All projects →</a></div>
@@ -192,7 +192,7 @@ page(
   heading('Engineering & leadership', 'About me') +
     `<section class="bio">
 <h2>Identity at Intuit</h2><div>
-<p>I’m a Senior iOS Developer on Intuit’s Identity Native team. I work on how people sign in and verify their identity on iOS, including passkeys, SIM-based authentication, and other authentication factors.</p>
+<p>I’m Justin Goulet, also known as Tizzle. I’m a Senior iOS Developer on Intuit’s Identity Native team. I work on how people sign in and verify their identity on iOS, including passkeys, SIM-based authentication, and other authentication factors.</p>
 <p>I led the iOS integration for invitation acceptance and served as the native engineering point of contact for Security Spark and security remediation initiatives.</p>
 <p>Outside of Intuit, I’m building CrossCrew, a collaborative crossword app, and BeerHopper, a toolkit for brewers.</p></div>
 <h2>How I got started</h2><div>
