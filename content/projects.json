@@ -22,6 +22,7 @@
   },
   {
     "id": "beerhopper",
+    "site": "https://www.beerhopper.com/",
     "bundle": "com.beerhopper.ios.BeerHopper",
     "title": "BeerHopper",
     "category": "Brewing tools",
@@ -34,9 +35,7 @@
       "REST"
     ],
     "description": "My first Beer Hopper helped people find a pint. Now I’m building tools for the people brewing it. The SwiftUI app lets brewers run calculations without signing in, share a result and reopen it on iPhone or the web through the same link.",
-    "links": {
-      "Website": "https://www.beerhopper.com/"
-    }
+    "links": {}
   },
   {
     "id": "hyrecar",
